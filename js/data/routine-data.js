@@ -48,13 +48,13 @@ export const ALL_DAYS = [
 ];
 
 export const PERIODS = [
-  { id: 1, name: { en: '1st', bn: '১ম' }, start: '01:30 PM', end: '02:15 PM' },
-  { id: 2, name: { en: '2nd', bn: '২য়' }, start: '02:15 PM', end: '03:00 PM' },
-  { id: 3, name: { en: '3rd', bn: '৩য়' }, start: '03:00 PM', end: '03:45 PM' },
-  { id: 4, name: { en: '4th', bn: '৪র্থ' }, start: '03:45 PM', end: '04:30 PM' },
-  { id: 5, name: { en: '5th', bn: '৫ম' }, start: '04:30 PM', end: '05:15 PM' },
-  { id: 6, name: { en: '6th', bn: '৬ষ্ঠ' }, start: '05:15 PM', end: '06:00 PM' },
-  { id: 7, name: { en: '7th', bn: '৭ম' }, start: '06:00 PM', end: '06:45 PM' }
+  { id: 1, name: { en: '1st', bn: '১ম' }, start: '01:20 PM', end: '01:55 PM' },
+  { id: 2, name: { en: '2nd', bn: '২য়' }, start: '01:55 PM', end: '02:30 PM' },
+  { id: 3, name: { en: '3rd', bn: '৩য়' }, start: '02:30 PM', end: '03:05 PM' },
+  { id: 4, name: { en: '4th', bn: '৪র্থ' }, start: '03:05 PM', end: '03:40 PM' },
+  { id: 5, name: { en: '5th', bn: '৫ম' }, start: '03:40 PM', end: '04:15 PM' },
+  { id: 6, name: { en: '6th', bn: '৬ষ্ঠ' }, start: '04:15 PM', end: '04:50 PM' },
+  { id: 7, name: { en: '7th', bn: '৭ম' }, start: '04:50 PM', end: '05:25 PM' }
 ];
 
 export const SUBJECTS = {
